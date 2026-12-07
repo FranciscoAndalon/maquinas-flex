@@ -1,0 +1,93 @@
+Equipo,lunes,riesgo_falla,alerta_falla,riesgo_grave,alerta_grave
+LaBarranca,2026-08-24,0.823910,True,0.082726,True
+Chilindrina,2026-08-24,0.540755,True,0.047091,False
+Senai,2026-08-24,0.604583,True,0.044063,False
+Las Vegas,2026-08-24,0.582175,True,0.044026,False
+Aquiles,2026-08-24,0.450484,True,0.042724,False
+Canada,2026-08-24,0.504499,True,0.038403,False
+Stormio,2026-08-24,0.433722,True,0.037915,False
+Aranzazu,2026-08-24,0.454581,True,0.037769,False
+Charros,2026-08-24,0.493079,True,0.036791,False
+Hidalgo,2026-08-24,0.417905,True,0.034723,False
+La Llorona,2026-08-24,0.477704,True,0.034111,False
+Chicago,2026-08-24,0.441319,True,0.033507,False
+Doumen,2026-08-24,0.518799,True,0.033261,False
+Bonita,2026-08-24,0.479094,True,0.031782,False
+Ruisenores,2026-08-24,0.559904,True,0.031546,False
+La Mole,2026-08-24,0.465243,True,0.031335,False
+LaFuria,2026-08-24,0.434332,True,0.031124,False
+Nono,2026-08-24,0.450301,True,0.030298,False
+Zapopan,2026-08-24,0.431190,True,0.029949,False
+Mana,2026-08-24,0.449976,True,0.029888,False
+Tijuana,2026-08-24,0.422019,True,0.029168,False
+Cleopatra,2026-08-24,0.587095,True,0.028372,False
+Melozio,2026-08-24,0.408680,True,0.028300,False
+Huang Tian,2026-08-24,0.418282,True,0.027430,False
+Wason,2026-08-24,0.443296,True,0.027047,False
+Consentida,2026-08-24,0.437619,True,0.026860,False
+Robusta,2026-08-24,0.477330,True,0.026438,False
+Cuca,2026-08-24,0.400788,True,0.025049,False
+Acatic,2026-08-24,0.400428,True,0.023176,False
+Vertuo,2026-08-24,0.392465,True,0.022336,False
+Francia,2026-08-24,0.381616,True,0.022279,False
+Kiko,2026-08-24,0.409401,True,0.022044,False
+Rapidita,2026-08-24,0.371798,True,0.021953,False
+ElTri,2026-08-24,0.377504,True,0.020472,False
+Monarca,2026-08-24,0.340229,True,0.019740,False
+Chorreada,2026-08-24,0.370219,True,0.019069,False
+Mazamitla,2026-08-24,0.374341,True,0.018936,False
+Chisqueada,2026-08-24,0.370101,True,0.018138,False
+Galaxia,2026-08-24,0.363339,True,0.017271,False
+Adams,2026-08-24,0.347347,True,0.016842,False
+Mike Rover,2026-08-24,0.364326,True,0.015483,False
+La Simi,2026-08-24,0.330485,True,0.015392,False
+Mukachevo,2026-08-24,0.326450,True,0.014939,False
+Hulk,2026-08-24,0.405352,True,0.014772,False
+Preferida,2026-08-24,0.352404,True,0.013166,False
+Lo Jefe,2026-08-24,0.279550,True,0.012835,False
+Molinos,2026-08-24,0.298711,True,0.011492,False
+Chamaco,2026-08-24,0.287411,True,0.010726,False
+Yucatan,2026-08-24,0.284707,True,0.010689,False
+Robin,2026-08-24,0.268935,True,0.010414,False
+Manaus,2026-08-24,0.272325,True,0.010322,False
+Jalisco,2026-08-24,0.272627,True,0.010284,False
+Baloo,2026-08-24,0.272623,True,0.010284,False
+Thor,2026-08-24,0.271120,True,0.010281,False
+LaMaya,2026-08-24,0.271506,True,0.010250,False
+Malinche,2026-08-24,0.270006,True,0.010248,False
+Ajax,2026-08-24,0.267785,True,0.010182,False
+Grulla,2026-08-24,0.266687,True,0.010149,False
+Tapalpa,2026-08-24,0.266684,True,0.010149,False
+Minerva,2026-08-24,0.266682,True,0.010149,False
+Aguascalientes,2026-08-24,0.267063,True,0.010118,False
+Mazatlan,2026-08-24,0.251656,True,0.008776,False
+Austria,2026-08-24,0.233297,False,0.007548,False
+La Facilita,2026-08-24,0.227121,False,0.007159,False
+Uvita,2026-08-24,0.224909,False,0.006962,False
+Guadalajara,2026-08-24,0.228411,False,0.006633,False
+Dormida,2026-08-24,0.206120,False,0.006576,False
+Juarez,2026-08-24,0.208643,False,0.005551,False
+Vibora,2026-08-24,0.189997,False,0.004786,False
+Caifanes,2026-08-24,0.188039,False,0.004743,False
+Batman,2026-08-24,0.187403,False,0.004740,False
+Quintana Roo,2026-08-24,0.172471,False,0.003988,False
+LaGloriosa,2026-08-24,0.157156,False,0.003236,False
+Las Americas,2026-08-24,0.143591,False,0.002700,False
+Libertad,2026-08-24,0.137592,False,0.002544,False
+Ingrata,2026-08-24,0.125317,False,0.002104,False
+Molotov,2026-08-24,0.119624,False,0.001922,False
+Sonora,2026-08-24,0.116191,False,0.001816,False
+Tlajomulco,2026-08-24,0.098494,False,0.001341,False
+Universal,2026-08-24,0.098494,False,0.001341,False
+Ahualulco,2026-08-24,0.098494,False,0.001341,False
+Guerrero,2026-08-24,0.098494,False,0.001341,False
+Tequila,2026-08-24,0.098494,False,0.001341,False
+Tapatia,2026-08-24,0.098494,False,0.001341,False
+RioColorado,2026-08-24,0.098494,False,0.001341,False
+Puebla,2026-08-24,0.098494,False,0.001341,False
+Pto Vallarta,2026-08-24,0.098494,False,0.001341,False
+Nayarit,2026-08-24,0.098494,False,0.001341,False
+Mexico,2026-08-24,0.098494,False,0.001341,False
+Magdalena,2026-08-24,0.098494,False,0.001341,False
+Jamay,2026-08-24,0.098494,False,0.001341,False
+LaNortena,2026-08-24,0.098494,False,0.001341,False
