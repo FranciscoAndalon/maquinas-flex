@@ -1,8 +1,8 @@
 
 import pandas as pd
 
-from datos import cargar_datos, preparar_datos, COLUMNA_DESCRIPCION, COLUMNA_DISPOSITIVO
-from experimentos import ARCHIVO_ENTRADA
+from datos import cargar_datos, preparar_datos
+from experimento import ARCHIVO_ENTRADA
 from modelos import MODELOS_DISPONIBLES
 
 # Archivo de salida
@@ -29,7 +29,7 @@ def main():
     categorias_predichas.loc[tiene_descripcion] = list(modelo.predict(descripciones[tiene_descripcion]))
 
     # Numero de ticket, descripcion y dispositivo original, mas la categoria predicha
-    resultado = tabla.iloc[:, [0, COLUMNA_DESCRIPCION, COLUMNA_DISPOSITIVO]].copy()
+    resultado = tabla.copy()
     resultado["categoria_predicha"] = categorias_predichas
 
     resultado.to_excel(ARCHIVO_SALIDA, index=False)

@@ -1,0 +1,15 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebooks y reportes temporales
+.ipynb_checkpoints/
+reporte_resumen.html
+
+# Archivos del sistema operativo (macOS / Windows / WSL)
+.DS_Store
+*:Zone.Identifier
+Thumbs.db

@@ -1,0 +1,11 @@
+# Dependencias principales (modelo_fallas.py, MapeoColumnas/predicciones.py, EDA_flex.ipynb)
+pandas>=2.0
+numpy>=1.26
+openpyxl>=3.1
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# Dependencias opcionales (experimentos adicionales en MapeoColumnas/experimento.py y perfilado en EDA_flex.ipynb)
+# sentence-transformers>=3.0
+# fasttext-wheel>=0.9
+# ydata-profiling>=4.0

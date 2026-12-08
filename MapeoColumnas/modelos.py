@@ -11,7 +11,7 @@ from datos import normalizar_texto
 
 
 # Todos los modelos tienen fit(descripciones, dispositivos) y predict(descripciones),
-# asi experimentos.py los evalua con el mismo codigo.
+# asi experimento.py los evalua con el mismo codigo.
 
 def crear_vectorizador_tfidf():
     # Palabras y pares de palabras + caracteres (ayuda con faltas de ortografia)
@@ -109,7 +109,7 @@ def crear_fasttext():
     return ClasificadorFastText()
 
 
-# Nombre que se usa en experimentos.py -> funcion que crea el modelo
+# Nombre que se usa en experimento.py -> funcion que crea el modelo
 MODELOS_DISPONIBLES = {
     "tfidf_svm": crear_tfidf_svm,
     "tfidf_regresion_logistica": crear_tfidf_regresion_logistica,

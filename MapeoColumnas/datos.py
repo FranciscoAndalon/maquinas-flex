@@ -2,6 +2,7 @@ import re
 import unicodedata
 import pandas as pd
 
+COLUMNA_TICKET = 0
 COLUMNA_DESCRIPCION = 16
 COLUMNA_DISPOSITIVO = 27
 MINIMO_EJEMPLOS = 5
@@ -26,10 +27,16 @@ def normalizar_texto(texto):
 
 
 def cargar_datos(ruta_excel):
-    tabla = pd.read_excel(ruta_excel, sheet_name="Data")
+    columnas = sorted([COLUMNA_TICKET, COLUMNA_DESCRIPCION, COLUMNA_DISPOSITIVO])
+    tabla = pd.read_excel(ruta_excel, sheet_name="Data", usecols=columnas)
+    tabla = tabla.iloc[:, [
+        columnas.index(COLUMNA_TICKET),
+        columnas.index(COLUMNA_DESCRIPCION),
+        columnas.index(COLUMNA_DISPOSITIVO),
+    ]]
 
-    descripciones = tabla.iloc[:, COLUMNA_DESCRIPCION]
-    dispositivos = tabla.iloc[:, COLUMNA_DISPOSITIVO]
+    descripciones = tabla.iloc[:, 1]
+    dispositivos = tabla.iloc[:, 2]
 
     return tabla, descripciones, dispositivos
 
